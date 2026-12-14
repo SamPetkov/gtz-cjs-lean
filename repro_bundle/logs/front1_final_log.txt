@@ -1,0 +1,51 @@
+=== 1. SELF-CONTAINED WEIGHTED GtzWeighted(6,3) (smallrow=OFF -> depends ONLY on Lean-verified GtzCjs!) ===
+=== Front 1 Rigorous Interval Certifier v5 (WEIGHTED GtzWeighted(6,3), smallrow=OFF) ===
+Target lambda = 0.779400 (C_3 = 1.132713, global t-band=[0.4749, 0.5242]), max_nodes=1000000, threads=6
+Elapsed: 0.00s | BFS levels: 1 | Total nodes: 1
+Pruned -> maxvol: 0, CS_norm: 0, CJS: 0, smallrow: 0, Ramsey: 1, single_triple: 0, wbox_cover: 0
+UNPRUNED boxes: 0 | Unpruned bbox_vol: 0.0000e+00 (0.000000% of symmetry domain)
+>>> 100% UNCONDITIONALLY CERTIFIED: GtzWeighted(6, 3) holds at lambda = 0.779400 (C_3 = 1.132713)! <<<
+=== Front 1 Rigorous Interval Certifier v5 (WEIGHTED GtzWeighted(6,3), smallrow=OFF) ===
+Target lambda = 0.780000 (C_3 = 1.132277, global t-band=[0.4576, 0.5399]), max_nodes=10000000, threads=6
+Elapsed: 1.48s | BFS levels: 45 | Total nodes: 1457451
+Pruned -> maxvol: 15992, CS_norm: 9052, CJS: 388039, smallrow: 0, Ramsey: 0, single_triple: 260810, wbox_cover: 54833
+UNPRUNED boxes: 0 | Unpruned bbox_vol: 0.0000e+00 (0.000000% of symmetry domain)
+>>> 100% UNCONDITIONALLY CERTIFIED: GtzWeighted(6, 3) holds at lambda = 0.780000 (C_3 = 1.132277)! <<<
+=== Front 1 Rigorous Interval Certifier v5 (WEIGHTED GtzWeighted(6,3), smallrow=OFF) ===
+Target lambda = 0.782000 (C_3 = 1.130828, global t-band=[0.4232, 0.5692]), max_nodes=25000000, threads=6
+Elapsed: 20.43s | BFS levels: 26 | Total nodes: 15232741
+Pruned -> maxvol: 190106, CS_norm: 44872, CJS: 2648516, smallrow: 0, Ramsey: 0, single_triple: 2717983, wbox_cover: 2013063
+UNPRUNED boxes: 0 | Unpruned bbox_vol: 0.0000e+00 (0.000000% of symmetry domain)
+>>> 100% UNCONDITIONALLY CERTIFIED: GtzWeighted(6, 3) holds at lambda = 0.782000 (C_3 = 1.130828)! <<<
+=== Front 1 Rigorous Interval Certifier v5 (WEIGHTED GtzWeighted(6,3), smallrow=OFF) ===
+Target lambda = 0.784000 (C_3 = 1.129385, global t-band=[0.3987, 0.5885]), max_nodes=60000000, threads=6
+Elapsed: 73.20s | BFS levels: 24 | Total nodes: 46691960
+Pruned -> maxvol: 581907, CS_norm: 106771, CJS: 5951013, smallrow: 0, Ramsey: 0, single_triple: 7963797, wbox_cover: 8734369
+UNPRUNED boxes: 0 | Unpruned bbox_vol: 0.0000e+00 (0.000000% of symmetry domain)
+>>> 100% UNCONDITIONALLY CERTIFIED: GtzWeighted(6, 3) holds at lambda = 0.784000 (C_3 = 1.129385)! <<<
+=== 2. SELF-CONTAINED UNWEIGHTED GtzOriginal(6,3) (smallrow=OFF) ===
+=== Front 1 Rigorous Interval Certifier v5 (UNWEIGHTED GtzOriginal(6,3), smallrow=OFF) ===
+Target lambda = 0.920000 (C_3 = 1.042572, global t-band=[0.0000, 0.6342]), max_nodes=100000000, threads=6
+Elapsed: 23.03s | BFS levels: 30 | Total nodes: 73923055
+Pruned -> maxvol: 21961, CS_norm: 7412, CJS: 9604544, smallrow: 0, Ramsey: 0, single_triple: 27313911, wbox_cover: 0
+UNPRUNED boxes: 0 | Unpruned bbox_vol: 0.0000e+00 (0.000000% of symmetry domain)
+>>> 100% UNCONDITIONALLY CERTIFIED: GtzOriginal(6, 3) holds at lambda = 0.920000 (C_3 = 1.042572)! <<<
+=== Front 1 Rigorous Interval Certifier v5 (UNWEIGHTED GtzOriginal(6,3), smallrow=OFF) ===
+Target lambda = 0.930000 (C_3 = 1.036952, global t-band=[0.0000, 0.6446]), max_nodes=150000000, threads=6
+Elapsed: 46.31s | BFS levels: 30 | Total nodes: 149132294
+Pruned -> maxvol: 31920, CS_norm: 12169, CJS: 13997422, smallrow: 0, Ramsey: 0, single_triple: 60493938, wbox_cover: 0
+UNPRUNED boxes: 0 | Unpruned bbox_vol: 0.0000e+00 (0.000000% of symmetry domain)
+>>> 100% UNCONDITIONALLY CERTIFIED: GtzOriginal(6, 3) holds at lambda = 0.930000 (C_3 = 1.036952)! <<<
+=== 3. CONJECTURE THRESHOLD lambda = 1.0000 RESIDUAL VOLUME DIAGNOSTIC ===
+=== Front 1 Rigorous Interval Certifier v5 (UNWEIGHTED GtzOriginal(6,3), smallrow=ON) ===
+Target lambda = 1.000000 (C_3 = 1.000000, global t-band=[0.1667, 1.0000]), max_nodes=50000000, threads=6
+Elapsed: 15.47s | BFS levels: 28 | Total nodes: 50005297
+Pruned -> maxvol: 53024, CS_norm: 10697, CJS: 143972, smallrow: 0, Ramsey: 0, single_triple: 24550267, wbox_cover: 0
+UNPRUNED boxes: 410387 | Unpruned bbox_vol: 1.1500e-02 (5.174990% of symmetry domain)
+Sample unpruned box midpoint C0: [0.9688, 0.9688, 0.7188, 0.9688, 0.7188, 0.7812, 0.0312, 0.4688, 0.5625]
+=== Front 1 Rigorous Interval Certifier v5 (WEIGHTED GtzWeighted(6,3), smallrow=ON) ===
+Target lambda = 1.000000 (C_3 = 1.000000, global t-band=[0.0000, 1.0000]), max_nodes=20000000, threads=6
+Elapsed: 45.52s | BFS levels: 18 | Total nodes: 20014253
+Pruned -> maxvol: 250277, CS_norm: 0, CJS: 0, smallrow: 0, Ramsey: 0, single_triple: 0, wbox_cover: 151305
+UNPRUNED boxes: 9734283 | Unpruned bbox_vol: 1.6910e+00 (380.484018% of symmetry domain)
+Sample unpruned box midpoint C0: [1.0000, 0.2500, 0.2500, 0.7500, 0.7500, -0.2500, 0.7500, 0.7500, 0.5000]

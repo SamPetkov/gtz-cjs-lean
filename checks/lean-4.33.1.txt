@@ -1,0 +1,29 @@
+Lean v4.33.1 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Fresh project outputs, pinned Mathlib. Each listed module compiled in order, then the root.
+lean -j2 -DwarningAsError=true -o <module>.olean <module>.lean
+All SHA-256 values match the archived Lean sources after applying the described version adjustments and normalizing LF line endings.
+
+Defs
+Caratheodory
+RankTwo
+SchurCjs
+Duality
+Audit
+'GtzCjs.exists_reduced_weighted_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GtzCjs.gtzWeightedAt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GtzCjs.cjs_induction_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GtzCjs.gtzWeightedAt_three_cjs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GtzCjs.gtzWeightedAt_four_cjs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GtzCjs.gtzWeightedAt_five_cjs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GtzCjs.gtzWeightedAt_six_cjs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GtzCjs.gtz_unweighted_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GtzCjs.gtz_unweighted_corank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+731ca1f57eb5b38837e2017ea2c4af3a685bb494921072dbeca3643dbe8c8d9a  GtzCjs.lean
+8317ff8d2c70b835d17b92f59daa6ebc3c6efba281db65a1270aba3ea601d948  GtzCjs/Audit.lean
+5668ae057fca2871fc053773fedd7bce7257327db813f4bb254397ead6952034  GtzCjs/Caratheodory.lean
+73728fee3874ecc55b8949d714850d1c007b5c11b5f9f6473c6d3968979ac63e  GtzCjs/Defs.lean
+48a031fe0d9f66fbe9b076c7d1a6f510508dde5ed03932c5e4b824b37a5b9c39  GtzCjs/Duality.lean
+2f90586af94d85005a795e6ea700c11ce899528e97130a6bf1c0c3a39a72f804  GtzCjs/RankTwo.lean
+dbe688b6c840b47e464deb967831bc4dbd7e9693043aba2e1c0c43bc740a8303  GtzCjs/SchurCjs.lean
+checked GtzCjs

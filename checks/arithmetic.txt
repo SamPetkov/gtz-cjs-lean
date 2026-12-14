@@ -1,0 +1,16 @@
+[PASS] Check 1: Universal multivariate polynomial identities (Lemma 3.2, d_lam g, d_mu g, Q_D, r>=8 cutoff) & simplex Case A' verified.
+[PASS] Check 2: Exact Q(sqrt(41)) rank-3 algebraic theorem verified (mu3*=0.7790627288, C3*=1.1329579368).
+       fixed-n (4, 8): lam in [0.592358817, 0.592358817], certified t(4,8) <= 3.674960 < sqrt(17) = 4.123106
+       fixed-n (4, 9): lam in [0.566857882, 0.566857882], certified t(4,9) <= 3.984595 < sqrt(21) = 4.582576
+       fixed-n (5,10): lam in [0.410310935, 0.410310935], certified t(5,10) <= 4.936777 < sqrt(26) = 5.099020
+       fixed-n (5,11): lam in [0.396290616, 0.396290616], certified t(5,11) <= 5.268530 < sqrt(31) = 5.567764
+       fixed-row descent (5,10): certified t(5,10) <= 4.856716
+[PASS] Check 3: Lean rational chain, certified <=10^-11 root enclosures (r=3..7), exact fixed-n ceilings, and Xu/Laguerre comparisons verified.
+       ablation [Complex D=9, Real mu2=1   ]: mu in [0.68290937, 0.68290937] < 3 - sqrt(5) = 0.76393202
+       ablation [Real D=6, Complex mu2_C   ]: mu in [0.66957605, 0.66957605] < 3 - sqrt(5) = 0.76393202
+       ablation [Complex D=9, Complex mu2_C]: mu in [0.58647166, 0.58647166] < 3 - sqrt(5) = 0.76393202
+[PASS] Check 4: Real-vs-complex separation (41 < 45) and exact Table 2 ablation intervals verified.
+[PASS] Check 5: Exact Q(sqrt(5)) Lemma 5.1 identities, pure-rational witnesses for lam=0.779456 & 0.77945633, and separate-extrema crossing bracket (0.77945633, 0.77945635) verified.
+[PASS] Check 6: Exact Q(sqrt(5)) icosahedral ETF (3/50) and exact Q(omega) Holden U_1 (1/18) Plucker fourth moments verified.
+
+ALL 6 EXACT ARITHMETIC CERTIFICATE & IDENTITY SUITES PASSED (0 assert, 0 floats in checks).

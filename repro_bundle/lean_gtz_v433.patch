@@ -1,0 +1,35 @@
+--- a/GtzCjs/SchurCjs.lean
++++ b/GtzCjs/SchurCjs.lean
+@@ -156,7 +156,8 @@
+       fun j k => (if j = k then 1 else 0) - u j * u k / (1 - v' 0)
+     refine ⟨Q, ?_, ?_⟩
+     · ext a b
+-      simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.one_apply, Q]
++      simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.one_apply]
++      dsimp only [Q]
+       have hne : 1 - v' 0 ≠ 0 := ne_of_gt hd_pos
+       have hterm : ∀ j : Fin (r + 1),
+           ((if j = a then (1 : ℝ) else 0) - u j * u a / (1 - v' 0)) *
+--- a/GtzCjs/Duality.lean
++++ b/GtzCjs/Duality.lean
+@@ -132,7 +132,8 @@
+           Fin.succ_inj] at hab
+         rw [Fin.sum_univ_succ] at hab
+         simp only [hQU_row0, zero_mul, zero_add] at hab
+-        simpa [U_sub, Matrix.mul_apply, Matrix.transpose_apply, Matrix.one_apply] using hab
++        simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.one_apply]
++        simpa [U_sub] using hab
+       -- Apply induction hypothesis to U_sub (note (m + 1) - (r + 1) = m - r!)
+       obtain ⟨W_sub, hW_sub_orth, hW_sub_comp⟩ := ih m hrm U_sub hU_sub_orth
+       -- Embed W_sub with zero top row and rotate back by Q
+@@ -160,8 +161,8 @@
+           have h0 : QU a'.succ 0 * QU b'.succ 0 = 0 := by simp [hQU_col0]
+           rw [h0, zero_add]
+           have hcomp := congr_fun (congr_fun hW_sub_comp a') b'
+-          simpa [U_sub, W0, Matrix.add_apply, Matrix.mul_apply, Matrix.transpose_apply,
+-            Matrix.one_apply, Fin.succ_inj] using hcomp
++          simp only [Matrix.add_apply, Matrix.mul_apply, Matrix.transpose_apply, Matrix.one_apply] at hcomp
++          simpa [U_sub, W0, Fin.succ_inj] using hcomp
+       refine ⟨W, ?_, ?_⟩
+       · ext a b
+         simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.one_apply,
