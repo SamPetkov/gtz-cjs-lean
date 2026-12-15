@@ -10,6 +10,18 @@ $$
 
 The same bound holds when $U$ has $n-3$ columns and we select $n-3$ rows. [Two short Lean examples](lean/CheckStatements.lean) state these conclusions in coordinates and bound the squared norm of the inverse applied to every vector.
 
+<!-- mathematical-illustration -->
+## Which three measurements would you keep out of six?
+
+Suppose six readings together preserve the length of every three-dimensional signal. Keep the wrong three and a unit signal can shrink to about 0.141. In the example below, swapping the last reading raises the shortest possible output to 0.600. When we recover the signal, the reciprocal of this minimum tells us how much measurement error can grow in the worst case.
+
+What can we guarantee for **every** real matrix with $n\ge 4$ rows and three orthonormal columns? The Lean proof reduces the choice to at most six weighted rows, picks one, then uses Sun’s rank-two result for the remaining pair. The resulting bound on error amplification is about $1.133\sqrt n$. The GTZ conjecture asks for $\sqrt n$.
+
+![A unit input rotates while two choices of three rows map it to a thin ellipse and a rounder one.](docs/intuition/motion.gif)
+
+This slice of a six-row example contains both worst directions, so the two inscribed circles show the true minimum lengths for these selections. [Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## How to find the rows
 
 1. A [Carathéodory reduction](lean/GtzCjs/Caratheodory.lean) represents the weighted frame with at most $r(r+1)/2$ rows at rank $r$.
